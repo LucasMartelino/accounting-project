@@ -1,0 +1,4 @@
+selenium>=4.8.0
+webdriver-manager>=4.0.0
+openpyxl>=3.0.0
+customtkinter>=6.0.0
